@@ -1,4 +1,4 @@
-﻿# JARVIS — System Architecture
+# JARVIS — System Architecture
 
 ## 1. Introduction
 

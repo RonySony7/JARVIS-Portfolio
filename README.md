@@ -1,4 +1,4 @@
-﻿# JARVIS — Local AI Personal Assistant
+# JARVIS — Local AI Personal Assistant
 
 **A modular, local-first AI assistant built with Python, Ollama and SQLite.**
 
@@ -129,10 +129,10 @@ It combines interests in Python development, database management, software archi
 
 ---
 
-**Project:** JARVIS  
-**Category:** Local AI / Personal Assistant  
-**Primary Language:** Python  
-**Architecture:** Modular, local-first  
+**Project:** JARVIS
+**Category:** Local AI / Personal Assistant
+**Primary Language:** Python
+**Architecture:** Modular, local-first
 **Status:** In active development
 
 
